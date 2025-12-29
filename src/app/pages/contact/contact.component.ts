@@ -29,22 +29,22 @@ import { ReactiveFormsModule, FormBuilder, FormGroup, Validators } from '@angula
                    <div class="w-12 h-12 bg-navy/5 rounded-full flex items-center justify-center text-2xl mr-4 text-navy">📍</div>
                    <div>
                      <p class="font-bold text-navy text-lg">Visit Us</p>
-                     <p class="text-gray-600">123 Education Lane, Cityville, ST 12345</p>
+                     <p class="text-gray-600">PO Box 45, Zomba, Malawi</p>
                    </div>
                  </div>
                  <div class="flex items-start">
                    <div class="w-12 h-12 bg-navy/5 rounded-full flex items-center justify-center text-2xl mr-4 text-navy">📞</div>
                    <div>
                      <p class="font-bold text-navy text-lg">Call Us</p>
-                     <p class="text-gray-600">(555) 123-4567</p>
+                     <p class="text-gray-600">+265 99 123 4567</p>
                    </div>
                  </div>
                  <div class="flex items-start">
                    <div class="w-12 h-12 bg-navy/5 rounded-full flex items-center justify-center text-2xl mr-4 text-navy">✉️</div>
                    <div>
                      <p class="font-bold text-navy text-lg">Email Us</p>
-                     <p class="text-gray-600">info&#64;secondaryschool.edu</p>
-                     <p class="text-gray-600">admissions&#64;secondaryschool.edu</p>
+                     <p class="text-gray-600">info&#64;gregoryhigh.mw</p>
+                     <p class="text-gray-600">admissions&#64;gregoryhigh.mw</p>
                    </div>
                  </div>
                </div>

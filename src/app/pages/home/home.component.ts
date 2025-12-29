@@ -76,7 +76,7 @@ import { RouterLink } from '@angular/router';
              
              <div class="absolute bottom-0 left-0 p-8 z-20 w-full">
                <div class="bg-white/10 backdrop-blur-md p-6 rounded-2xl border border-white/20 group-hover:bg-gold/90 group-hover:border-gold transition-colors duration-300">
-                  <h3 class="text-2xl font-bold text-white group-hover:text-navy mb-2">Character</h3>
+                  <h3 class="text-2xl font-bold text-white group-hover:text-navy mb-2">Discipline</h3>
                   <p class="text-gray-200 text-sm group-hover:text-navy/80 mb-4 line-clamp-2">
                     Fostering character, integrity, and responsibility in a supportive environment.
                   </p>
@@ -108,7 +108,7 @@ import { RouterLink } from '@angular/router';
       </div>
     </section>
 
-    <!-- Welcome Section (Redesigned) -->
+     <!-- Welcome Section (Redesigned) -->
     <section class="py-32 bg-navy text-white relative overflow-hidden">
        <!-- Decorative Circles -->
        <div class="absolute top-0 right-0 -mr-20 -mt-20 w-96 h-96 bg-gold/10 rounded-full blur-3xl"></div>
@@ -120,7 +120,7 @@ import { RouterLink } from '@angular/router';
           <img src="assets/images/academics.png" alt="Students" class="relative rounded-3xl shadow-2xl w-full object-cover aspect-[4/3] grayscale hover:grayscale-0 transition-all duration-500">
         </div>
         <div class="md:w-1/2">
-          <h2 class="text-4xl md:text-5xl font-serif font-bold mb-8">Welcome to <span class="text-gold">Secondary School</span></h2>
+          <h2 class="text-4xl md:text-5xl font-serif font-bold mb-8">Welcome to <span class="text-gold">Gregory High School</span></h2>
           <p class="text-gray-300 text-lg mb-8 leading-relaxed">
             We are dedicated to providing a world-class education that prepares students for success in university and beyond. Our holistic approach ensures that every student develops academically, socially, and emotionally.
           </p>

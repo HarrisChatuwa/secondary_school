@@ -107,7 +107,7 @@ import { CommonModule } from '@angular/common';
             
             <div class="mt-12 text-center">
               <button class="bg-navy text-white px-8 py-4 rounded-full font-bold hover:bg-gold hover:text-navy transition-all duration-300 shadow-xl w-full sm:w-auto transform hover:-translate-y-1">
-                Download Application Form
+                Apply for Admission
               </button>
             </div>
           </div>

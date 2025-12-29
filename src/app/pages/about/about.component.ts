@@ -24,12 +24,12 @@ import { CommonModule } from '@angular/common';
             <img src="assets/images/principal.png" alt="Head Teacher" class="rounded-2xl shadow-2xl relative z-10 w-full object-cover aspect-[3/4] transform group-hover:scale-[1.02] transition-transform duration-500">
              <div class="absolute -bottom-6 -right-6 bg-white p-6 rounded-xl shadow-xl z-20 hidden md:block border border-gray-100">
                <p class="font-serif font-bold text-navy text-lg">Mrs. Sarah Johnson</p>
-               <p class="text-gold text-sm uppercase tracking-wide font-bold">Principal</p>
+               <p class="text-gold text-sm uppercase tracking-wide font-bold">Head Teacher</p>
              </div>
           </div>
           <div class="md:w-2/3">
             <span class="text-gold font-bold tracking-widest uppercase text-sm mb-2 block">Welcome Message</span>
-            <h2 class="text-4xl font-serif font-bold text-navy mb-8">From the Principal's Desk</h2>
+            <h2 class="text-4xl font-serif font-bold text-navy mb-8">Head Teacher's Message</h2>
             <div class="prose prose-lg text-gray-600 space-y-6">
               <p>
                 "Welcome to Secondary School, where we believe that every student has the potential to achieve greatness. 
